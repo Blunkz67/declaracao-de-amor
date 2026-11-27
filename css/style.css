@@ -1,0 +1,303 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff0f3;
+    font-family: 'Poppins', sans-serif;
+    color: #59343e;
+    overflow-x: hidden;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #8e354f;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    background-color: #70283f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 18px 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffc6d3;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    margin-bottom: 35px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(80, 30, 45, 0.08);
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #a13d5c;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* INÍCIO */
+
+.inicio {
+    text-align: center;
+}
+
+.inicio img {
+    width: 70%;
+    max-width: 450px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffe1e8;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #a13d5c;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+/* DECLARAÇÃO FINAL */
+
+.final {
+    background-color: #8e354f;
+    color: white;
+    text-align: center;
+}
+
+.final h2,
+.final h3 {
+    color: white;
+}
+
+.final h3 {
+    margin-top: 20px;
+    font-size: 27px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #70283f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .inicio img {
+        width: 85%;
+        height: 250px;
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .card {
+        flex: 1 1 200px;
+    }
+}
+
+/* CELULARES */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    /* Menu adaptado */
+
+    nav {
+        gap: 12px;
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* Conteúdo */
+
+    main {
+        padding: 15px 10px;
+    }
+
+    section {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+    }
+
+    section h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    section p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* Imagem */
+
+    .inicio img {
+        width: 100%;
+        height: 220px;
+        margin-top: 15px;
+    }
+
+    /* Cards empilhados */
+
+    .cards {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+
+    /* Declaração final */
+
+    .final h3 {
+        font-size: 23px;
+    }
+
+    /* Rodapé */
+
+    footer {
+        padding: 18px 10px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
